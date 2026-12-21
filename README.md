@@ -2,7 +2,7 @@
 
 ## Project Overview
 A hamburger-theme version of the classic 2048 game built with python and Pygame. 
-Instead of numbers, the game uses burger ingredient to represent diffente tile values.
+Instead of numbers, the game uses burger ingredient to represent different tile values.
 The player is then able to combine the tiles and build toward a final burger. The game
 includes a 4x4 2048-style board and a menu screen.
 
