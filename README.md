@@ -7,7 +7,6 @@ The player is then able to combine the tiles and build toward a final burger. Th
 includes a 4x4 2048-style board and a menu screen.
 
 ## How To play
-- Run the game.
 - Click the PLAY button on the menu screen.
 - Use the arrow keys to move the tiles:
 - Left Arrow
